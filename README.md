@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Cuvinte cheie: [cupon Noriel](https://cuponoman.ro/magazin/noriel), [cod promotional Noriel](https://cuponoman.ro/magazin/noriel), [cod reducere Noriel](https://cuponoman.ro/magazin/noriel), [voucher Noriel](https://cuponoman.ro/magazin/noriel) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Noriel](https://cuponoman.ro/magazin/noriel) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
